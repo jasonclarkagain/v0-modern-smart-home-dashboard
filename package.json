@@ -13,7 +13,7 @@
     "clsx": "^2.1.1",
     "lovable-tagger": "^1.1.8",
     "lucide-react": "^0.454.0",
-    "next": "15.2.4",
+    "next": "15.5.18",
     "next-themes": "latest",
     "react": "^19",
     "react-dom": "^19",
